@@ -1,0 +1,101 @@
+.pulsating-circle {
+ position: absolute;
+ left: 15px;
+ top: 50%;
+ -webkit-transform: translateX(-50%) translateY(-50%);
+ transform: translateX(-50%) translateY(-50%);
+ width: 15px;
+ height: 15px
+}
+
+.pulsating-circle:before {
+ position: relative;
+ width: 300%;
+ height: 300%;
+ -webkit-box-sizing: border-box;
+ -moz-box-sizing: border-box;
+ box-sizing: border-box;
+ margin-left: -100%;
+ margin-top: -100%;
+ border-radius: 45px;
+ -webkit-animation: pulse-ring 1.25s cubic-bezier(.215, .61, .355, 1) infinite;
+ animation: pulse-ring 1.25s cubic-bezier(.215, .61, .355, 1) infinite
+}
+
+.pulsating-circle:after,
+.pulsating-circle:before {
+ content: "";
+ display: block;
+ background-color: #c90e8a
+}
+
+.pulsating-circle:after {
+ position: absolute;
+ left: 0;
+ top: 0;
+ width: 100%;
+ height: 100%;
+ border-radius: 15px;
+ -webkit-box-shadow: 0 0 8px rgba(0, 0, 0, .3);
+ box-shadow: 0 0 8px rgba(0, 0, 0, .3);
+ -webkit-animation: pulse-dot 1.25s cubic-bezier(.455, .03, .515, .955) -.4s infinite;
+ animation: pulse-dot 1.25s cubic-bezier(.455, .03, .515, .955) -.4s infinite
+}
+
+@-webkit-keyframes pulse-ring {
+ 0% {
+  -webkit-transform: scale(.33);
+  transform: scale(.33)
+ }
+
+ 80%,
+ to {
+  opacity: 0
+ }
+}
+
+@keyframes pulse-ring {
+ 0% {
+  -webkit-transform: scale(.33);
+  transform: scale(.33)
+ }
+
+ 80%,
+ to {
+  opacity: 0
+ }
+}
+
+@-webkit-keyframes pulse-dot {
+ 0% {
+  -webkit-transform: scale(.8);
+  transform: scale(.8)
+ }
+
+ 50% {
+  -webkit-transform: scale(1);
+  transform: scale(1)
+ }
+
+ to {
+  -webkit-transform: scale(.8);
+  transform: scale(.8)
+ }
+}
+
+@keyframes pulse-dot {
+ 0% {
+  -webkit-transform: scale(.8);
+  transform: scale(.8)
+ }
+
+ 50% {
+  -webkit-transform: scale(1);
+  transform: scale(1)
+ }
+
+ to {
+  -webkit-transform: scale(.8);
+  transform: scale(.8)
+ }
+}
