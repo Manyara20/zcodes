@@ -6,10 +6,10 @@
     }
 </style>
 @section('content')
-<link href="{{ asset('contact/css/bootstrap.min.css') }}" rel="stylesheet">
-<link href="{{ asset('contact/lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
-<link href="{{ asset('contact/lib/animate/animate.min.css') }}" rel="stylesheet">
-<link rel="stylesheet" href="{{ asset('contact/css/contact.css') }}" />
+<link href="{{ secure_asset('contact/css/bootstrap.min.css') }}" rel="stylesheet">
+<link href="{{ secure_asset('contact/lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
+<link href="{{ secure_asset('contact/lib/animate/animate.min.css') }}" rel="stylesheet">
+<link rel="stylesheet" href="{{ secure_asset('contact/css/contact.css') }}" />
 
 <body data-w-id="600b1c5163150e16cddc928d" class="body">
 
@@ -28,7 +28,7 @@
                     <div class="col-lg-8">
                         <!-- Blog Detail Start -->
                         <div class="mb-5">
-                            <img src="{{ asset('uploads/' . $post->blog_image) }}" class="img-fluid" style="width: 100%; height: 20%; object-fit: cover;" alt="Blog Image">
+                            <img src="{{ secure_asset('uploads/' . $post->blog_image) }}" class="img-fluid" style="width: 100%; height: 20%; object-fit: cover;" alt="Blog Image">
                             <h5 class="me-3" style="COLOR:#eee; margin-left:-30rem; margin-top:1rem"><i class="far fa-user me-2"></i>{{ $post->user->name }}</h5>
                             <h5 class="me-3" style="COLOR:#eee; margin-top:-1.7rem"><i class="far fa-calendar-alt me-2"></i>{{ $post->created_at }}</h5>
 
@@ -109,7 +109,7 @@
                         </div>
                         @foreach($posts as $post)
                         <div class="d-flex rounded overflow-hidden mb-3">
-                            <img class="img-fluid" src="{{ asset('uploads/'. $post->blog_image) }}" style="width: 100px; height: 100px; object-fit: cover;" alt="">
+                            <img class="img-fluid" src="{{ secure_asset('uploads/'. $post->blog_image) }}" style="width: 100px; height: 100px; object-fit: cover;" alt="">
                             <a href="/blog-detail/{{ $post->id }}" class="h5 fw-semi-bold d-flex align-items-center bg-light px-3 mb-0">{{ $post->title }}
                             </a>
                         </div>
@@ -121,7 +121,7 @@
 
                     <!-- Image Start -->
                     <div class="mb-5 wow slideInUp" data-wow-delay="0.1s">
-                        <img src="{{ asset('img/abt-3.jpg') }}" alt="" class="img-fluid rounded">
+                        <img src="{{ secure_asset('img/abt-3.jpg') }}" alt="" class="img-fluid rounded">
                     </div>
                     <!-- Image End -->
 
@@ -169,16 +169,16 @@
         <!-- <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded back-to-top"><i class="bi bi-arrow-up" style="float:right"></i></a> -->
 
         <!-- JavaScript Libraries -->
-        <script src="{{ asset('contact/js/jquery.min.js') }}"></script>
-        <script src="{{ asset('contact/js/bootstrap.js') }}"></script>
-        <script src="{{ asset('contact/js/bootstrap.min.js') }}"></script>
-        <script src="{{ asset('contact/lib/wow/wow.min.js') }}"></script>
-        <script src="{{ asset('contact/lib/easing/easing.min.js') }}"></script>
-        <script src="{{ asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
-        <script src="{{ asset('contact/lib/counterup/counterup.min.js') }}"></script>
-        <script src="{{ asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
+        <script src="{{ secure_asset('contact/js/jquery.min.js') }}"></script>
+        <script src="{{ secure_asset('contact/js/bootstrap.js') }}"></script>
+        <script src="{{ secure_asset('contact/js/bootstrap.min.js') }}"></script>
+        <script src="{{ secure_asset('contact/lib/wow/wow.min.js') }}"></script>
+        <script src="{{ secure_asset('contact/lib/easing/easing.min.js') }}"></script>
+        <script src="{{ secure_asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
+        <script src="{{ secure_asset('contact/lib/counterup/counterup.min.js') }}"></script>
+        <script src="{{ secure_asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
 
         <!-- Template Javascript -->
-        <script src="{{ asset('contact/js/main.js') }}"></script>
+        <script src="{{ secure_asset('contact/js/main.js') }}"></script>
     </body>
     @endsection

@@ -99,14 +99,14 @@
 
 
 <script data-cfasync="false" src="../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
-<script src="{{ asset('assets/js/jquery-3.6.0.min.js') }}"></script>
+<script src="{{ secure_asset('assets/js/jquery-3.6.0.min.js') }}"></script>
 
-<script src="{{ asset('assets/js/bootstrap.bundle.min.js') }}"></script>
+<script src="{{ secure_asset('assets/js/bootstrap.bundle.min.js') }}"></script>
 
-<script src="{{ asset('assets/plugins/select2/js/select2.min.js') }}"></script>
+<script src="{{ secure_asset('assets/plugins/select2/js/select2.min.js') }}"></script>
 
-<script src="{{ asset('assets/plugins/theia-sticky-sidebar/ResizeSensor.js') }}"></script>
-<script src="{{ asset('assets/plugins/theia-sticky-sidebar/theia-sticky-sidebar.js') }}"></script>
+<script src="{{ secure_asset('assets/plugins/theia-sticky-sidebar/ResizeSensor.js') }}"></script>
+<script src="{{ secure_asset('assets/plugins/theia-sticky-sidebar/theia-sticky-sidebar.js') }}"></script>
 
-<script src="{{ asset('assets/js/script.js') }}"></script>
+<script src="{{ secure_asset('assets/js/script.js') }}"></script>
 @endsection

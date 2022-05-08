@@ -158,7 +158,7 @@
                     <div class="call-wrapper">
                         <div class="call-inner">
                             <div class="call-user">
-                                <img alt="User Image" src="{{ asset('/img/user/user.jpg') }}" class="call-avatar">
+                                <img alt="User Image" src="{{ secure_asset('/img/user/user.jpg') }}" class="call-avatar">
                                 <h4>Jonathan Doe</h4>
                                 <span>Connecting...</span>
                             </div>

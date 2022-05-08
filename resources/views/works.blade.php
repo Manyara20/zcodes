@@ -1,9 +1,9 @@
 @extends('layouts.app')
 @section('content')
-<link href="{{ asset('contact/css/bootstrap.min.css') }}" rel="stylesheet">
-<link href="{{ asset('contact/lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
-<link href="{{ asset('contact/lib/animate/animate.min.css') }}" rel="stylesheet">
-<link rel="stylesheet" href="{{ asset('contact/css/contact.css') }}" />
+<link href="{{ secure_asset('contact/css/bootstrap.min.css') }}" rel="stylesheet">
+<link href="{{ secure_asset('contact/lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
+<link href="{{ secure_asset('contact/lib/animate/animate.min.css') }}" rel="stylesheet">
+<link rel="stylesheet" href="{{ secure_asset('contact/css/contact.css') }}" />
 
 <body data-w-id="600b1c5163150e16cddc928d" class="body">
 
@@ -42,7 +42,7 @@
             Agudu Distributors<span class="text-span-7-copy">.<br /></span>
           </h5>
           <p class="body-text-copy small">
-            <img src="{{ asset('assets/images/Technician-App-copy.jpeg') }}" />
+            <img src="{{ secure_asset('assets/images/Technician-App-copy.jpeg') }}" />
             We built tax management software for Agudu that supported 20k daily users and launched a successful YCombinator bid for Tributi founders.
           </p>
           <a href="/services" target="_blank" class="button _100 w-button">View Case</a>
@@ -54,7 +54,7 @@
             Proactive Clinic System<span class="text-span-7-copy">.</span>
           </h5>
           <p class="body-text-copy small">
-            <img src="{{ asset('assets/images/how.jpeg') }}" />
+            <img src="{{ secure_asset('assets/images/how.jpeg') }}" />
             Whether you’re looking for a prototype to receive funding, an MVP to validate your product idea we’re here to help you throughout your journey.<br />
           </p>
           <a href="/services" target="_blank" class="button _100 w-button">View Case</a>
@@ -76,7 +76,7 @@
 
         </div>
         <div class="right middle">
-          <img src="{{ asset('img/exe.webp') }}" class="image30" />
+          <img src="{{ secure_asset('img/exe.webp') }}" class="image30" />
         </div>
       </div>
 
@@ -87,7 +87,7 @@
             Group5<span class="text-span-7-copy">.<br /></span>
           </h5>
           <p class="body-text-copy small">
-            <img src="{{ asset('img/bit.webp') }}" />
+            <img src="{{ secure_asset('img/bit.webp') }}" />
             Our development team has extensive exprience in providing web based solutions based on varying technologies such as PHP and ruby. We have the know-how and passion to provide simple and effective online solutions to our clients
           </p>
           <a href="/services" target="_blank" class="button _100 w-button">View Case</a>
@@ -99,7 +99,7 @@
             Riara Group of Schools<span class="text-span-7-copy">.</span>
           </h5>
           <p class="body-text-copy small">
-            <img src="{{ asset('assets/images/how.jpeg') }}" />
+            <img src="{{ secure_asset('assets/images/how.jpeg') }}" />
 
             We built a multi-sided custom CRM solution to help Dividend Finance book hundreds of millions in loans for solar panels each year.<br />
           </p>
@@ -120,7 +120,7 @@
             Giving Value to
             <span class="text-span-18">Your</span> Investment<span class="text-span-7-copy">.</span>
           </h2>
-          <img src="{{asset('img/hands.webp')}}" class="image-22" />
+          <img src="{{secure_asset('img/hands.webp')}}" class="image-22" />
 
           <p class="body-text centered-text">
             We understand that our job is to help our clients get value from investing in ICT, so they can be more successful in their core business. We realize that our clients do not look at ICT as merely necessary expenditure and in our approach to providing solutions we work with clients to foster close long-term relationships – rather than expecting one-off, arms length deals.
@@ -148,7 +148,7 @@
       <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.6s">
         <div class="testimonial-item my-4" style="background:#10020b">
           <div class="d-flex align-items-center border-bottom pt-5 pb-4 px-5">
-            <img class="img-fluid rounded" src="{{ asset('assets/img/user/user.jpg') }}" style="width: 60px; height: 60px;">
+            <img class="img-fluid rounded" src="{{ secure_asset('assets/img/user/user.jpg') }}" style="width: 60px; height: 60px;">
             <div class="ps-4">
               <h4 class="text-primary mb-1">Sarah Gatiri</h4>
               <small class="text-uppercase">Product Manager, Wakulima Society ltd</small>
@@ -160,7 +160,7 @@
         </div>
         <div class="testimonial-item my-4" style="background:#10020b">
           <div class="d-flex align-items-center border-bottom pt-5 pb-4 px-5">
-            <img class="img-fluid rounded" src="{{ asset('assets/img/user/user1.jpg') }}" style="width: 60px; height: 60px;">
+            <img class="img-fluid rounded" src="{{ secure_asset('assets/img/user/user1.jpg') }}" style="width: 60px; height: 60px;">
             <div class="ps-4">
               <h4 class="text-primary mb-1">Michelle Dalton</h4>
               <small class="text-uppercase">Direector, RF Technologies</small>
@@ -172,7 +172,7 @@
         </div>
         <div class="testimonial-item my-4" style="background:#10020b">
           <div class="d-flex align-items-center border-bottom pt-5 pb-4 px-5">
-            <img class="img-fluid rounded" src="{{ asset('assets/img/user/user2.jpg') }}" style="width: 60px; height: 60px;">
+            <img class="img-fluid rounded" src="{{ secure_asset('assets/img/user/user2.jpg') }}" style="width: 60px; height: 60px;">
             <div class="ps-4">
               <h4 class="text-primary mb-1">Ishmael Hussein</h4>
               <small class="text-uppercase">CEO, Bowdoin International</small>
@@ -184,7 +184,7 @@
         </div>
         <div class="testimonial-item my-4" style="background:#10020b">
           <div class="d-flex align-items-center border-bottom pt-5 pb-4 px-5">
-            <img class="img-fluid rounded" src="{{ asset('assets/img/user/user3.jpg') }}" style="width: 60px; height: 60px;">
+            <img class="img-fluid rounded" src="{{ secure_asset('assets/img/user/user3.jpg') }}" style="width: 60px; height: 60px;">
             <div class="ps-4">
               <h4 class="text-primary mb-1">John Ndakala</h4>
               <small class="text-uppercase">Executive Manager, Masomo Inc.</small>
@@ -198,16 +198,16 @@
     </div>
   </div>
   <!-- Testimonial End -->
-  <script src="{{ asset('contact/js/jquery.min.js') }}"></script>
-  <script src="{{ asset('contact/js/bootstrap.js') }}"></script>
-  <script src="{{ asset('contact/js/bootstrap.min.js') }}"></script>
-  <script src="{{ asset('contact/lib/wow/wow.min.js') }}"></script>
-  <script src="{{ asset('contact/lib/easing/easing.min.js') }}"></script>
-  <script src="{{ asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
-  <script src="{{ asset('contact/lib/counterup/counterup.min.js') }}"></script>
-  <script src="{{ asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/js/jquery.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/js/bootstrap.js') }}"></script>
+  <script src="{{ secure_asset('contact/js/bootstrap.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/lib/wow/wow.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/lib/easing/easing.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/lib/counterup/counterup.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
 
   <!-- Template Javascript -->
-  <script src="{{ asset('contact/js/main.js') }}"></script>
+  <script src="{{ secure_asset('contact/js/main.js') }}"></script>
 
   @endsection

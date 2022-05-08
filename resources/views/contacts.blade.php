@@ -1,10 +1,10 @@
 @extends('layouts.app')
 @section('content')
 
-<link href="{{ asset('contact/css/bootstrap.min.css') }}" rel="stylesheet">
-<link href="{{ asset('contact/lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
-<link href="{{ asset('contact/lib/animate/animate.min.css') }}" rel="stylesheet">
-<link rel="stylesheet" href="{{ asset('contact/css/contact.css') }}" />
+<link href="{{ secure_asset('contact/css/bootstrap.min.css') }}" rel="stylesheet">
+<link href="{{ secure_asset('contact/lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
+<link href="{{ secure_asset('contact/lib/animate/animate.min.css') }}" rel="stylesheet">
+<link rel="stylesheet" href="{{ secure_asset('contact/css/contact.css') }}" />
 
 
 <body data-w-id="600b1c5163150e16cddc928d" class="body">
@@ -368,16 +368,16 @@
   </div>
 
 
-  <script src="{{ asset('contact/js/jquery.min.js') }}"></script>
-  <script src="{{ asset('contact/js/bootstrap.js') }}"></script>
-  <script src="{{ asset('contact/js/bootstrap.min.js') }}"></script>
-  <script src="{{ asset('contact/lib/wow/wow.min.js') }}"></script>
-  <script src="{{ asset('contact/lib/easing/easing.min.js') }}"></script>
-  <script src="{{ asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
-  <script src="{{ asset('contact/lib/counterup/counterup.min.js') }}"></script>
-  <script src="{{ asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/js/jquery.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/js/bootstrap.js') }}"></script>
+  <script src="{{ secure_asset('contact/js/bootstrap.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/lib/wow/wow.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/lib/easing/easing.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/lib/counterup/counterup.min.js') }}"></script>
+  <script src="{{ secure_asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
 
   <!-- Template Javascript -->
-  <script src="{{ asset('contact/js/main.js') }}"></script>
+  <script src="{{ secure_asset('contact/js/main.js') }}"></script>
 
   @endsection
