@@ -84,7 +84,7 @@
         <div id="w-node-_66784d7c-2979-b0b5-d55c-bf4da2a90d79-90b00f57" class="grid-div">
           <p class="body-text space label">Cryptocurrency miner</p>
           <h5 class="h3">
-            Evacodes<span class="text-span-7-copy">.<br /></span>
+            Group5<span class="text-span-7-copy">.<br /></span>
           </h5>
           <p class="body-text-copy small">
             <img src="{{ asset('img/bit.webp') }}" />
@@ -150,48 +150,48 @@
           <div class="d-flex align-items-center border-bottom pt-5 pb-4 px-5">
             <img class="img-fluid rounded" src="{{ asset('assets/img/user/user.jpg') }}" style="width: 60px; height: 60px;">
             <div class="ps-4">
-              <h4 class="text-primary mb-1">Client Name</h4>
-              <small class="text-uppercase">Profession</small>
+              <h4 class="text-primary mb-1">Sarah Gatiri</h4>
+              <small class="text-uppercase">Product Manager, Wakulima Society ltd</small>
             </div>
           </div>
           <div class="pt-4 pb-5 px-5">
-            Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam
+            Quality is always there. Top of the game in terms of that exhibit companies.They listened to the unique needs of a fine artist. Their design impressed us. The team is friendly, knowledgeable, and helpful - they work well together.
           </div>
         </div>
         <div class="testimonial-item my-4" style="background:#10020b">
           <div class="d-flex align-items-center border-bottom pt-5 pb-4 px-5">
             <img class="img-fluid rounded" src="{{ asset('assets/img/user/user1.jpg') }}" style="width: 60px; height: 60px;">
             <div class="ps-4">
-              <h4 class="text-primary mb-1">Client Name</h4>
-              <small class="text-uppercase">Profession</small>
+              <h4 class="text-primary mb-1">Michelle Dalton</h4>
+              <small class="text-uppercase">Direector, RF Technologies</small>
             </div>
           </div>
           <div class="pt-4 pb-5 px-5">
-            Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam
+            Zcodes is above and beyond their competitors and I have talked and met with the others. Some of them wouldn’t even follow up very well when I was just talking to them about them possibly providing services.
           </div>
         </div>
         <div class="testimonial-item my-4" style="background:#10020b">
           <div class="d-flex align-items-center border-bottom pt-5 pb-4 px-5">
             <img class="img-fluid rounded" src="{{ asset('assets/img/user/user2.jpg') }}" style="width: 60px; height: 60px;">
             <div class="ps-4">
-              <h4 class="text-primary mb-1">Client Name</h4>
-              <small class="text-uppercase">Profession</small>
+              <h4 class="text-primary mb-1">Ishmael Hussein</h4>
+              <small class="text-uppercase">CEO, Bowdoin International</small>
             </div>
           </div>
           <div class="pt-4 pb-5 px-5">
-            Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam
+            Zcodes has been a wonderful partner for our organization. Their work building a new website for us at the Bowdoin International Music Festival resulted in growth across the organization.
           </div>
         </div>
         <div class="testimonial-item my-4" style="background:#10020b">
           <div class="d-flex align-items-center border-bottom pt-5 pb-4 px-5">
             <img class="img-fluid rounded" src="{{ asset('assets/img/user/user3.jpg') }}" style="width: 60px; height: 60px;">
             <div class="ps-4">
-              <h4 class="text-primary mb-1">Client Name</h4>
-              <small class="text-uppercase">Profession</small>
+              <h4 class="text-primary mb-1">John Ndakala</h4>
+              <small class="text-uppercase">Executive Manager, Masomo Inc.</small>
             </div>
           </div>
           <div class="pt-4 pb-5 px-5">
-            Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam
+            We worked with Zcodes on a major web and brand redesign project, and I highly recommend them without hesitation. They are very talented, thorough, and professional--full of creative ideas and timely in execution.
           </div>
         </div>
       </div>

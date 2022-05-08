@@ -68,7 +68,7 @@
           Blockchain Development<span class="text-span-2">.</span><span class="text-span-6"></span><br />
         </h2>
         <p class="body-text space">
-          It’s an excellent time to get on the Blockchain tech hype train. With EVA Codes, you can implement any blockchain project. We are NFT and DeFi fans who follow all the industry trends to make your new and unique idea happen!<br />
+          It’s an excellent time to get on the Blockchain tech hype train. With Zcodes, you can implement any blockchain project. We are NFT and DeFi fans who follow all the industry trends to make your new and unique idea happen!<br />
           Consult you on Blockchain-Related Topics. All you want to know about Blockchain, we know it all. If you like us to explain the whole thing to you, drop us a line. You'll get a proper plan of action on your query.
         </p>
       </div>

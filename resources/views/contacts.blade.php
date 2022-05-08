@@ -51,7 +51,7 @@
             </div>
             <div class="ps-4">
               <h5 class="text-white mb-0">whatsaap</h5>
-              <h4 class="text-white mb-0">0789456387</h4>
+              <h4 class="text-white mb-0">+254 706 127 075</h4>
             </div>
           </div>
         </div>
@@ -63,7 +63,7 @@
             </div>
             <div class="ps-4">
               <h5 class="text-white  mb-0">phone</h5>
-              <h4 class="text-white  mb-0">+254799267881</h3>
+              <h4 class="text-white  mb-0">+254 706 127 075</h3>
             </div>
           </div>
         </div>
@@ -322,14 +322,14 @@
               <h5 class="h4" style="color:#c90e8a"><i class="fa fa-phone-alt text-primary me-3"></i>24 hrs telephone support</h5>
             </div>
           </div>
-          <p class="body-text">Eirmod sed tempor lorem ut dolores. Aliquyam sit sadipscing kasd ipsum. Dolor ea et dolore et at sea ea at dolor, justo ipsum duo rebum sea invidunt voluptua. Eos vero eos vero ea et dolore eirmod et. Dolores diam duo invidunt lorem. Elitr ut dolores magna sit. Sea dolore sanctus sed et. Takimata takimata sanctus sed.</p>
+          <p class="body-text">We are here to help. We are friendly and available to chat.Reach to us anytime and we'll happily answer your questions and create an effective solution for your instructional needs.</p>
           <div class="d-flex align-items-center mt-2 wow zoomIn" data-wow-delay="0.6s">
             <div class="d-flex align-items-center justify-content-center rounded" style="width: 60px; height: 60px; background:#c90e8a;">
               <i class="fa fa-phone-alt text-white"></i>
             </div>
             <div class="ps-4">
               <h5 class="mb-2" style="color:#c90e8a">Call to ask any question</h5>
-              <h4 class="mb-0" style="color:#c90e8a">+012 345 6789</h4>
+              <h4 class="mb-0" style="color:#c90e8a">+254 706 127 075</h4>
             </div>
           </div>
         </div>

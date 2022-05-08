@@ -196,7 +196,7 @@
           We are Global<span class="text-span-3">. </span><br />
         </h2>
         <p class="body-text space">
-          Our scale of work revolution takes a global approach. The key to every successful client project is our network of no-code partners: developers, designers, and product experts, who use our tools and standards to bring amazing products to life.
+          Our scale of work revolution takes a global approach. The key to every successful client project is our network of partners: developers, designers, and product experts, who use our tools and standards to bring amazing products to life.
           <!-- <a href="#" target="_blank" class="button w-button">See Profile</a> -->
         </p>
         <div class="div-block-41-copy">

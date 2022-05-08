@@ -35,7 +35,7 @@
     <div data-aos="zoom-in" data-aos-delay="100">
       <div class="centered-div">
         <h2 class="h1 centered">
-          <span class="text-span-18">Our</span> Services
+          <span class="text-span-18">What We</span> Do
         </h2>
         <p class="body-text centered-text">
           Our business doctrine is driven by providing robust, proven and scalable solutions that meet if not exceed the industry expectations, thus we seek to form strong alliances with leading technology providers as well as our clients.
@@ -229,7 +229,7 @@
         </div> -->
       </div>
       <div class="right">
-        <img src="{{ asset('img/ezra.png') }}" class="image-25" />
+        <img src="{{ asset('img/ezra-head.jpg') }}" class="image-25" />
       </div>
     </div>
   </div>
