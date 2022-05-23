@@ -5,16 +5,16 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0">
     <title>Zcodes | web, blockchain, startup, custom development</title>
-    <link rel="shortcut icon" type="image/x-icon" href="{{ secure_asset('assets/img/favicon.png') }}">
-    <link rel="stylesheet" href="{{ secure_asset('assets/css/bootstrap.min.css') }}">
-    <link rel="stylesheet" href="{{ secure_asset('assets/css/bootstrap-datetimepicker.min.css') }}">
-    <link rel="stylesheet" href="{{ secure_asset('assets/plugins/fontawesome/css/fontawesome.min.css') }}">
-    <link rel="stylesheet" href="{{ secure_asset('assets/plugins/fontawesome/css/all.min.css') }}">
-    <link rel="stylesheet" href="{{ secure_asset('assets/css/owl.carousel.min.css') }}">
-    <link rel="stylesheet" href="{{ secure_asset('assets/css/owl.theme.default.min.css') }}">
-    <link rel="stylesheet" href="{{ secure_asset('assets/plugins/aos/aos.css') }}">
-    <link rel="stylesheet" href="{{ secure_asset('assets/css/style.css') }}">
-    <link rel="stylesheet" href="{{ secure_asset('assets/css/styles.css') }}">
+    <link rel="shortcut icon" type="image/x-icon" href="{{ asset('assets/img/favicon.png') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/bootstrap.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/bootstrap-datetimepicker.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/plugins/fontawesome/css/fontawesome.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/plugins/fontawesome/css/all.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/owl.carousel.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/owl.theme.default.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/plugins/aos/aos.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/styles.css') }}">
 
 
 </head>
@@ -34,7 +34,7 @@
                         </a>
                         <a href="/" class="navbar-brand logo">
 
-                            <img src="{{ secure_asset('img/z code.png') }}" class="img-fluid" alt="Logo" style="background:#000">
+                            <img src="{{ asset('img/z code.png') }}" class="img-fluid" alt="Logo" style="background:#000">
                         </a>
                     </div>
                     <div class="main-menu-wrapper">
@@ -42,7 +42,7 @@
                             <a href="/" class="menu-logo">
                                 ZCODES
 
-                                {{-- <img src="{{ secure_asset('assets/img/logo.png') }}" class="img-fluid" alt="Logo"> --}}
+                                {{-- <img src="{{ asset('assets/img/logo.png') }}" class="img-fluid" alt="Logo"> --}}
                             </a>
                             <a id="menu_close" class="menu-close" href="javascript:void(0);">
                                 <i class="fas fa-times"></i>
@@ -106,36 +106,36 @@
         @include('partials.footer')
     </div>
 
-    <script data-cfasync="false" src="{{ secure_asset('cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js') }}">
+    <script data-cfasync="false" src="{{ asset('cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js') }}">
     </script>
-    <script src="{{ secure_asset('assets/js/jquery-3.6.0.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/bootstrap.js') }}"></script>
-    <script src="{{ secure_asset('assets/plugins/select2/js/select2.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/moment.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/bootstrap-datetimepicker.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/bootstrap.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/owl.carousel.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/plugins/aos/aos.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/script.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/slick.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/templatemo.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/templatemo.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/lib/wow/wow.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/lib/easing/easing.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/lib/waypoints/waypoints.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/lib/counterup/counterup.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/lib/owlcarousel/owl.carousel.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/boostrap.bundle.min.js') }}"></script>
-    <script src="{{ secure_asset('assets1/vendor/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
-    <script src="{{ secure_asset('assets1/vendor/glightbox/js/glightbox.min.js') }}"></script>
-    <script src="{{ secure_asset('assets1/vendor/isotope-layout/isotope.pkgd.min.js') }}"></script>
-    <script src="{{ secure_asset('assets1/vendor/php-email-form/validate.js') }}"></script>
-    <script src="{{ secure_asset('assets1/vendor/swiper/swiper-bundle.min.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/script.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/main.js') }}"></script>
-    <script src="{{ secure_asset('assets1/js/main.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/zcodes.js') }}"></script>
-    <script src="{{ secure_asset('assets/js/finance.js') }}"></script>
+    <script src="{{ asset('assets/js/jquery-3.6.0.min.js') }}"></script>
+    <script src="{{ asset('assets/js/bootstrap.js') }}"></script>
+    <script src="{{ asset('assets/plugins/select2/js/select2.min.js') }}"></script>
+    <script src="{{ asset('assets/js/moment.min.js') }}"></script>
+    <script src="{{ asset('assets/js/bootstrap-datetimepicker.min.js') }}"></script>
+    <script src="{{ asset('assets/js/bootstrap.min.js') }}"></script>
+    <script src="{{ asset('assets/js/owl.carousel.min.js') }}"></script>
+    <script src="{{ asset('assets/plugins/aos/aos.js') }}"></script>
+    <script src="{{ asset('assets/js/script.js') }}"></script>
+    <script src="{{ asset('assets/js/slick.min.js') }}"></script>
+    <script src="{{ asset('assets/js/templatemo.js') }}"></script>
+    <script src="{{ asset('assets/js/templatemo.min.js') }}"></script>
+    <script src="{{ asset('assets/lib/wow/wow.min.js') }}"></script>
+    <script src="{{ asset('assets/lib/easing/easing.min.js') }}"></script>
+    <script src="{{ asset('assets/lib/waypoints/waypoints.min.js') }}"></script>
+    <script src="{{ asset('assets/lib/counterup/counterup.min.js') }}"></script>
+    <script src="{{ asset('assets/lib/owlcarousel/owl.carousel.min.js') }}"></script>
+    <script src="{{ asset('assets/js/boostrap.bundle.min.js') }}"></script>
+    <script src="{{ asset('assets1/vendor/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
+    <script src="{{ asset('assets1/vendor/glightbox/js/glightbox.min.js') }}"></script>
+    <script src="{{ asset('assets1/vendor/isotope-layout/isotope.pkgd.min.js') }}"></script>
+    <script src="{{ asset('assets1/vendor/php-email-form/validate.js') }}"></script>
+    <script src="{{ asset('assets1/vendor/swiper/swiper-bundle.min.js') }}"></script>
+    <script src="{{ asset('assets/js/script.js') }}"></script>
+    <script src="{{ asset('assets/js/main.js') }}"></script>
+    <script src="{{ asset('assets1/js/main.js') }}"></script>
+    <script src="{{ asset('assets/js/zcodes.js') }}"></script>
+    <script src="{{ asset('assets/js/finance.js') }}"></script>
 </body>
 
 </html>

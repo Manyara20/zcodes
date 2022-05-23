@@ -1,9 +1,9 @@
 @extends('layouts.app')
 @section('content')
-<link href="{{ secure_asset('contact/css/bootstrap.min.css') }}" rel="stylesheet">
-<link href="{{ secure_asset('contact/lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
-<link href="{{ secure_asset('contact/lib/animate/animate.min.css') }}" rel="stylesheet">
-<link rel="stylesheet" href="{{ secure_asset('contact/css/contact.css') }}" />
+<link href="{{ asset('contact/css/bootstrap.min.css') }}" rel="stylesheet">
+<link href="{{ asset('contact/lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
+<link href="{{ asset('contact/lib/animate/animate.min.css') }}" rel="stylesheet">
+<link rel="stylesheet" href="{{ asset('contact/css/contact.css') }}" />
 
 <body data-w-id="600b1c5163150e16cddc928d" class="body">
 
@@ -28,7 +28,7 @@
                             <div class="blog-item bg-light rounded overflow-hidden">
                                 <div class="blog-img position-relative overflow-hidden">
 
-                                    <img class="blog-image-full" src="{{ secure_asset('uploads/' . $post->blog_image) }}" alt="Blog Image" />
+                                    <img class="blog-image-full" src="{{ asset('uploads/' . $post->blog_image) }}" alt="Blog Image" />
 
                                     <a class="position-absolute top-0 start-0 bg-primary text-white rounded-end mt-5 py-2 px-4" href="">Web Design</a>
                                 </div>
@@ -113,7 +113,7 @@
                         @foreach($posts as $post)
                         <div class="d-flex rounded overflow-hidden mb-3">
 
-                            <img src="{{ secure_asset('uploads/' . $post->blog_image) }}" class="img-fluid" style="width:90px" alt="Blog Image">
+                            <img src="{{ asset('uploads/' . $post->blog_image) }}" class="img-fluid" style="width:90px" alt="Blog Image">
 
                             <a href="/blog-detail/{{ $post->id }}" class="h5 fw-semi-bold d-flex align-items-center bg-light px-3 mb-0">{{ $post->title }}
                             </a>
@@ -126,7 +126,7 @@
 
                     <!-- Image Start -->
                     <div class="mb-5 wow slideInUp" data-wow-delay="0.1s">
-                        <img src="{{ secure_asset('img/abt-3.jpg') }}" alt="" class="img-fluid rounded">
+                        <img src="{{ asset('img/abt-3.jpg') }}" alt="" class="img-fluid rounded">
                     </div>
                     <!-- Image End -->
 
@@ -170,15 +170,15 @@
     </div>
     <!-- Blog End -->
 
-    <script src="{{ secure_asset('contact/js/jquery.min.js') }}"></script>
-    <script src="{{ secure_asset('contact/js/bootstrap.js') }}"></script>
-    <script src="{{ secure_asset('contact/js/bootstrap.min.js') }}"></script>
-    <script src="{{ secure_asset('contact/lib/wow/wow.min.js') }}"></script>
-    <script src="{{ secure_asset('contact/lib/easing/easing.min.js') }}"></script>
-    <script src="{{ secure_asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
-    <script src="{{ secure_asset('contact/lib/counterup/counterup.min.js') }}"></script>
-    <script src="{{ secure_asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
+    <script src="{{ asset('contact/js/jquery.min.js') }}"></script>
+    <script src="{{ asset('contact/js/bootstrap.js') }}"></script>
+    <script src="{{ asset('contact/js/bootstrap.min.js') }}"></script>
+    <script src="{{ asset('contact/lib/wow/wow.min.js') }}"></script>
+    <script src="{{ asset('contact/lib/easing/easing.min.js') }}"></script>
+    <script src="{{ asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
+    <script src="{{ asset('contact/lib/counterup/counterup.min.js') }}"></script>
+    <script src="{{ asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
 
     <!-- Template Javascript -->
-    <script src="{{ secure_asset('contact/js/main.js') }}"></script>
+    <script src="{{ asset('contact/js/main.js') }}"></script>
     @endsection

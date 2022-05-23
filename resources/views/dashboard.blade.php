@@ -72,7 +72,6 @@
                             </div>
                         </div>
                     </div>
-
                     <!-- <div class="col-md-12 col-lg-4 dash-board-list pink">
                         <div class="dash-widget">
                             <div class="circle-bar">
@@ -101,7 +100,6 @@
                         </div>
                     </div> -->
                 </div>
-
                 <!-- <div class="row">
                     <div class="col-md-12">
                         <h4 class="mb-4">Blog Posts</h4>
@@ -158,7 +156,7 @@
                     <div class="call-wrapper">
                         <div class="call-inner">
                             <div class="call-user">
-                                <img alt="User Image" src="{{ secure_asset('/img/user/user.jpg') }}" class="call-avatar">
+                                <img alt="User Image" src="{{ asset('/img/user/user.jpg') }}" class="call-avatar">
                                 <h4>Jonathan Doe</h4>
                                 <span>Connecting...</span>
                             </div>

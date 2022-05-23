@@ -34,7 +34,7 @@
                                                 <td>
                                                     <h2 class="table-avatar">
                                                         <a href="profile.html" class="avatar avatar-sm me-2">
-                                                            <img class="avatar-img rounded-circle" src="{{ secure_asset('assets/img/user/user2.jpg') }}" alt="User Image"></a>
+                                                            <img class="avatar-img rounded-circle" src="{{ asset('assets/img/user/user2.jpg') }}" alt="User Image"></a>
                                                         <a href="/blog">{{ $user->name }}</a>
                                                     </h2>
                                                 </td>
@@ -68,7 +68,7 @@
                     <div class="call-wrapper">
                         <div class="call-inner">
                             <div class="call-user">
-                                <img alt="User Image" src="{{ secure_asset('/img/user/user.jpg') }}" class="call-avatar">
+                                <img alt="User Image" src="{{ asset('/img/user/user.jpg') }}" class="call-avatar">
                                 <h4>Jonathan Doe</h4>
                                 <span>Connecting...</span>
                             </div>

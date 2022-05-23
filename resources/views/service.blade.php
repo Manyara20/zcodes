@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('content')
-<link rel="stylesheet" href="{{ secure_asset('assets/theme.css') }}" />
+<link rel="stylesheet" href="{{ asset('assets/theme.css') }}" />
 
 <body data-w-id="600b1c5163150e16cddc928d" class="body">
 
@@ -76,10 +76,10 @@
         <div class="col-lg-6 d-flex justify-content-center left half align-items-start">
           <div class="card position-relative shadow approach" style="width: 550px; height:400px; margin-top:8rem; right:6rem; top:-4rem;">
             <div class="position-absolute z-index--1 me-10 me-xxl-0">
-              <img src="{{ secure_asset('img/bg.png') }}" style="width:550px;" alt="shape" />
+              <img src="{{ asset('img/bg.png') }}" style="width:550px;" alt="shape" />
             </div>
             <div class="card-body p-3">
-              <img class="mb-4 mt-2 rounded-2 chain" style="width:550px; height:350px;" src="{{ secure_asset('img/block.jpg') }}" alt="booking" />
+              <img class="mb-4 mt-2 rounded-2 chain" style="width:550px; height:350px;" src="{{ asset('img/block.jpg') }}" alt="booking" />
             </div>
           </div>
         </div>
@@ -90,10 +90,10 @@
       <div class="col-lg-6 d-flex justify-content-center left half align-items-start">
         <div class="card position-relative shadow approach" style="width: 550px; height:400px; margin-top:5rem; left:-3rem; top:-3rem;">
           <div class=" position-absolute z-index--1 me-10 me-xxl-0">
-            <img src="{{ secure_asset('img/bg.png') }}" style="width:550px;" alt="shape" />
+            <img src="{{ asset('img/bg.png') }}" style="width:550px;" alt="shape" />
           </div>
           <div class="card-body p-3">
-            <img class="mb-4 mt-2 rounded-2" style="width:550px; height:350px;" src="{{ secure_asset('img/africa.webp') }}" alt="booking" />
+            <img class="mb-4 mt-2 rounded-2" style="width:550px; height:350px;" src="{{ asset('img/africa.webp') }}" alt="booking" />
           </div>
         </div>
       </div>
@@ -117,7 +117,7 @@
           <h2 class="h1 no-space">
             Mobile & Web Development<span class="text-span-14"></span><span class="text-span-3">.</span><span class="text-span-6"></span><br />
           </h2>
-          <img class="mb-4 mt-2 rounded-2" style="width:400px; height:250px;" src="{{ secure_asset('img/d1.png') }}" alt="booking" />
+          <img class="mb-4 mt-2 rounded-2" style="width:400px; height:250px;" src="{{ asset('img/d1.png') }}" alt="booking" />
           <p class="body-text space">
             We pride in our team of developers who are continously seeking to innovate powerful solutions based on the windows, android and IOS mobile platforms.<br />
           </p>
@@ -130,7 +130,7 @@
           <h2 class="h1 no-space">
             Custom Development<span class="text-span-14"></span><span class="text-span-3">.</span><span class="text-span-6"></span><br />
           </h2>
-          <img class="mb-4 mt-2 rounded-2" style="width:400px; height:250px;" src="{{ secure_asset('img/custom.jpg') }}" alt="booking" />
+          <img class="mb-4 mt-2 rounded-2" style="width:400px; height:250px;" src="{{ asset('img/custom.jpg') }}" alt="booking" />
           <p class="body-text space">
             Our development team has extensive exprience in providing web based solutions based on varying technologies such as PHP and ruby. We have the know-how and passion to provide simple and effective online solutions to our clients
           </p>
@@ -343,7 +343,7 @@
         <div class="row">
           <div class="col-lg-3 col-sm-6 mb-6">
             <div class="card service-card shadow-hover rounded-3 text-center align-items-center" style="background:#210317; border:1px solid #eee">
-              <div class="card-body what p-xxl-5 p-4"> <img src="{{secure_asset('img/block.webp') }}" width="75" alt="Service" />
+              <div class="card-body what p-xxl-5 p-4"> <img src="{{asset('img/block.webp') }}" width="75" alt="Service" />
                 <h2 class="h2" style="color:#eee">Blockchain dev</h2>
                 <h3 class="mb-3 body-text" style=" text-align: left;">services we offer are:</h3>
 
@@ -360,7 +360,7 @@
           </div>
           <div class="col-lg-3 col-sm-6 mb-6">
             <div class="card service-card shadow-hover rounded-3 text-center align-items-center" style="background:#210317; border:1px solid #eee">
-              <div class=" card-body what p-xxl-5 p-4"> <img src="{{secure_asset('img/app.jpg') }}" width="75" alt="Service" />
+              <div class=" card-body what p-xxl-5 p-4"> <img src="{{asset('img/app.jpg') }}" width="75" alt="Service" />
                 <h2 class="h2" style="color:#eee">Custom dev</h2>
                 <h3 class="mb-3 body-text" style="text-align: left;">services we offer are:</h3>
                 <ul class="p-2 body-text" style="font-size:20px; text-align: left;">
@@ -376,7 +376,7 @@
           </div>
           <div class="col-lg-3 col-sm-6 mb-6">
             <div class="card service-card shadow-hover rounded-3 text-center align-items-center" style="background:#210317; border:1px solid #eee">
-              <div class="card-body what p-xxl-5 p-4"> <img src="{{ secure_asset('img/custom.jpg') }}" width="75" alt="Service" />
+              <div class="card-body what p-xxl-5 p-4"> <img src="{{ asset('img/custom.jpg') }}" width="75" alt="Service" />
                 <h2 class="mb-3 h2" style="color:#fff">Startup dev</h2>
                 <h3 class="mb-3 body-text" style="text-align: left;">services we offer are:</h3>
 
@@ -394,7 +394,7 @@
           <div class="col-lg-3 col-sm-6 mb-6">
             <div class="card service-card shadow-hover rounded-3 text-center align-items-center" style="background:#210317; border:1px solid #eee">
               <div class="card-body what p-xxl-5 p-4">
-                <img src="{{ secure_asset('img/d1.png') }}" width="75" alt="Service" />
+                <img src="{{ asset('img/d1.png') }}" width="75" alt="Service" />
                 <h2 class="mb-3 h2" style="color:#fff">Mobile dev </h2>
                 <h3 class="mb-3 body-text" style="text-align: left;">services we offer are:</h3>
 
@@ -423,21 +423,21 @@
             <h3 class="fs-lg-8 fs-7 h1 centered"> What We Focus On</h3>
           </div>
           <div class="d-flex align-items-start mb-5 wecando">
-            <div class="bg-primary me-sm-4 me-3 p-3" style="border-radius: 13px"> <img src="{{ secure_asset('img/selection.svg') }}" width="22" alt="steps" /></div>
+            <div class="bg-primary me-sm-4 me-3 p-3" style="border-radius: 13px"> <img src="{{ asset('img/selection.svg') }}" width="22" alt="steps" /></div>
             <div class="flex-1">
               <h5 class="h3">Complex enterprise solutions</h5>
               <p class="body-text-copy small">First and foremost we listen to your ideas. <br class="d-none d-sm-block"> You know your business the best, our work is to take your vision into account as one of the most important factors and build an outstanding brand that will help you compete and outshine in the competitive business world.</p>
             </div>
           </div>
           <div class="d-flex align-items-start mb-5">
-            <div class="bg-danger me-sm-4 me-3 p-3" style="border-radius: 13px"> <img src="{{ secure_asset('img/water-sport.svg') }}" width="22" alt="steps" /></div>
+            <div class="bg-danger me-sm-4 me-3 p-3" style="border-radius: 13px"> <img src="{{ asset('img/water-sport.svg') }}" width="22" alt="steps" /></div>
             <div class="flex-1">
               <h5 class="h3">Strategic Approach</h5>
               <p class="body-text-copy small"> Once we understand the problem you want to solve, we are able to describe, in detail, the strategic design strategy we will use to create your website.</p>
             </div>
           </div>
           <div class="d-flex align-items-start mb-5">
-            <div class="bg-info me-sm-4 me-3 p-3" style="border-radius: 13px"> <img src="{{ secure_asset('img/taxi.svg') }}" width="22" alt="steps" /></div>
+            <div class="bg-info me-sm-4 me-3 p-3" style="border-radius: 13px"> <img src="{{ asset('img/taxi.svg') }}" width="22" alt="steps" /></div>
             <div class="flex-1">
               <h5 class="h3">Understanding Conversions</h5>
               <p class="body-text-copy small">As a development firm, we not only employ marketing experts but also integrates core marketing principles into everything we do. We design every element of your product to work in tandem to drive conversions.</p>
@@ -447,10 +447,10 @@
         <div class="col-lg-6 d-flex justify-content-center align-items-start approach">
           <div class=" card position-relative shadow" style="width: 570px; height:400px; margin-top:5rem;">
             <div class="position-absolute z-index--1 me-10 me-xxl-0" style="right:-160px;top:-210px;">
-              <img src="{{ secure_asset('img/bg.png') }}" style="max-width:550px;" alt="shape" />
+              <img src="{{ asset('img/bg.png') }}" style="max-width:550px;" alt="shape" />
             </div>
             <div class="card-body p-3">
-              <img class="mb-4 mt-2 rounded-2" style="width:550px; height:350px;" src="{{ secure_asset('img/tech.png') }}" alt="booking" />
+              <img class="mb-4 mt-2 rounded-2" style="width:550px; height:350px;" src="{{ asset('img/tech.png') }}" alt="booking" />
             </div>
           </div>
         </div>

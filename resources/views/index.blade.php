@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('content')
 
-<link rel="stylesheet" href="{{ secure_asset('assets/theme.css') }}" />
+<link rel="stylesheet" href="{{ asset('assets/theme.css') }}" />
 
 <body data-w-id="600b1c5163150e16cddc928d" class="body">
 
@@ -94,7 +94,7 @@
         </p>
       </div>
       <div class="right middle">
-        <img class="image-30" src="{{ secure_asset('img/About-us.png') }}" />
+        <img class="image-30" src="{{ asset('img/About-us.png') }}" />
       </div>
     </div>
     <p class="body-text space zcodes p-3" style="margin-top:-1.5rem">
@@ -155,10 +155,10 @@
       <div class="col-lg-6 d-flex justify-content-center left half align-items-start ">
         <div class="card position-relative shadow approach" style="width: 550px; height:400px; margin-top:-1rem; left:-3rem;">
           <div class=" position-absolute z-index--1 me-10 me-xxl-0">
-            <img src="{{ secure_asset('img/bg.png') }}" style="width:550px; margin-top:-5rem" alt="shape" />
+            <img src="{{ asset('img/bg.png') }}" style="width:550px; margin-top:-5rem" alt="shape" />
           </div>
           <div class="card-body p-3">
-            <img class="mb-4 mt-2 rounded-2" style="width:550px; height:350px; " src="{{ secure_asset('img/hands.webp') }}" alt="booking" />
+            <img class="mb-4 mt-2 rounded-2" style="width:550px; height:350px; " src="{{ asset('img/hands.webp') }}" alt="booking" />
           </div>
         </div>
       </div>
@@ -185,7 +185,7 @@
       @foreach( $posts as $post )
       <div id="w-node-_66784d7c-2979-b0b5-d55c-bf4da2a90d79-90b00f57" class="grid-div closeit wow slideInUp" data-wow-delay="0.6s">
         <!-- <p class="body-text space label">Composable Labs</p> -->
-        <img class="blog-image" src="{{ secure_asset('uploads/' .$post->blog_image) }}" />
+        <img class="blog-image" src="{{ asset('uploads/' .$post->blog_image) }}" />
         <h2 class="h3">
           {{ $post-> title}}
         </h2>
@@ -229,7 +229,7 @@
         </div> -->
       </div>
       <div class="right">
-        <img src="{{ secure_asset('img/ezra-head.jpg') }}" class="image-25" />
+        <img src="{{ asset('img/ezra-head.jpg') }}" class="image-25" />
       </div>
     </div>
   </div>

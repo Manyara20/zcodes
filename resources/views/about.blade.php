@@ -1,9 +1,9 @@
 @extends('layouts.app')
 @section('content')
-<link href="{{ secure_asset('contact/css/bootstrap.min.css') }}" rel="stylesheet">
-<link href="{{ secure_asset('contact/lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
-<link href="{{ secure_asset('contact/lib/animate/animate.min.css') }}" rel="stylesheet">
-<link rel="stylesheet" href="{{ secure_asset('contact/css/contact.css') }}" />
+<link href="{{ asset('contact/css/bootstrap.min.css') }}" rel="stylesheet">
+<link href="{{ asset('contact/lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
+<link href="{{ asset('contact/lib/animate/animate.min.css') }}" rel="stylesheet">
+<link rel="stylesheet" href="{{ asset('contact/css/contact.css') }}" />
 
 <body data-w-id="600b1c5163150e16cddc928d" class="body">
 
@@ -42,7 +42,7 @@
         </p>
       </div>
       <div class="right middle">
-        <img class="image-30" src="{{ secure_asset('assets/images/bg-01.jpg') }}" />
+        <img class="image-30" src="{{ asset('assets/images/bg-01.jpg') }}" />
       </div>
     </div>
 
@@ -116,7 +116,7 @@
         </div>
         <div class="col-lg-4  wow zoomIn" data-wow-delay="0.9s" style="min-height: 350px;">
           <div class="position-relative h-100 chooseus">
-            <img class="position-absolute w-100 h-100 rounded wow zoomIn" data-wow-delay="0.1s" src="{{ secure_asset('img/abt-5.jpg') }}" style="object-fit: cover; margin-left:-190px;">
+            <img class="position-absolute w-100 h-100 rounded wow zoomIn" data-wow-delay="0.1s" src="{{ asset('img/abt-5.jpg') }}" style="object-fit: cover; margin-left:-190px;">
           </div>
         </div>
         <div class="col-lg-4">
@@ -133,7 +133,7 @@
                 <i class="fa fa-phone-alt text-white"></i>
               </div> -->
               <h4 class="h3">24/7 Support</h4>
-              <p class="body-text">EVA Codes team is here to give you the best ways to make money. We’ll help you to choose the way that will bring you the most profit. With us, you can sit back and relax while your project will make some cash for you.
+              <p class="body-text">Zcodes team is here to give you the best ways to make money. We’ll help you to choose the way that will bring you the most profit. With us, you can sit back and relax while your project will make some cash for you.
 
               </p>
             </div>
@@ -215,22 +215,22 @@
         </div>
       </div>
       <div class="right">
-        <img src="{{ secure_asset('img/3comps.jpg') }}" class="image-global" />
+        <img src="{{ asset('img/3comps.jpg') }}" class="image-global" />
       </div>
     </div>
   </div>
 
 
-  <script src="{{ secure_asset('contact/js/jquery.min.js') }}"></script>
-  <script src="{{ secure_asset('contact/js/bootstrap.js') }}"></script>
-  <script src="{{ secure_asset('contact/js/bootstrap.min.js') }}"></script>
-  <script src="{{ secure_asset('contact/lib/wow/wow.min.js') }}"></script>
-  <script src="{{ secure_asset('contact/lib/easing/easing.min.js') }}"></script>
-  <script src="{{ secure_asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
-  <script src="{{ secure_asset('contact/lib/counterup/counterup.min.js') }}"></script>
-  <script src="{{ secure_asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
+  <script src="{{ asset('contact/js/jquery.min.js') }}"></script>
+  <script src="{{ asset('contact/js/bootstrap.js') }}"></script>
+  <script src="{{ asset('contact/js/bootstrap.min.js') }}"></script>
+  <script src="{{ asset('contact/lib/wow/wow.min.js') }}"></script>
+  <script src="{{ asset('contact/lib/easing/easing.min.js') }}"></script>
+  <script src="{{ asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
+  <script src="{{ asset('contact/lib/counterup/counterup.min.js') }}"></script>
+  <script src="{{ asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
 
   <!-- Template Javascript -->
-  <script src="{{ secure_asset('contact/js/main.js') }}"></script>
+  <script src="{{ asset('contact/js/main.js') }}"></script>
 
   @endsection

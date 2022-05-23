@@ -19,7 +19,6 @@
         "nunomaduro/collision": "^5.0",
         "phpunit/phpunit": "^9.3",
         "ext-gd": "*"
-
     },
   
     "require-dev": {

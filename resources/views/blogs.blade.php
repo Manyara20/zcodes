@@ -75,7 +75,7 @@
                                                 <td>
                                                     <h2 class="table-avatar">
                                                         <a href="profile.html" class="avatar avatar-sm me-2">
-                                                            <img class="avatar-img rounded-circle" src="{{ secure_asset('uploads/' .$post->blog_image) }}" alt="User Image">
+                                                            <img class="avatar-img rounded-circle" src="{{ asset('uploads/' .$post->blog_image) }}" alt="User Image">
                                                         </a>
                                                         <a href="/blog-detail/{{ $post->id }}">{{$post->title}}</a>
                                                     </h2>
@@ -101,14 +101,14 @@
         </div>
     </div>
 </div>
-<script src="{{ secure_asset('contact/js/jquery.min.js') }}"></script>
-<script src="{{ secure_asset('contact/js/bootstrap.js') }}"></script>
-<script src="{{ secure_asset('contact/js/bootstrap.min.js') }}"></script>
-<script src="{{ secure_asset('contact/lib/wow/wow.min.js') }}"></script>
-<script src="{{ secure_asset('contact/lib/easing/easing.min.js') }}"></script>
-<script src="{{ secure_asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
-<script src="{{ secure_asset('contact/lib/counterup/counterup.min.js') }}"></script>
-<script src="{{ secure_asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
+<script src="{{ asset('contact/js/jquery.min.js') }}"></script>
+<script src="{{ asset('contact/js/bootstrap.js') }}"></script>
+<script src="{{ asset('contact/js/bootstrap.min.js') }}"></script>
+<script src="{{ asset('contact/lib/wow/wow.min.js') }}"></script>
+<script src="{{ asset('contact/lib/easing/easing.min.js') }}"></script>
+<script src="{{ asset('contact/lib/waypoints/waypoints.min.js') }}"></script>
+<script src="{{ asset('contact/lib/counterup/counterup.min.js') }}"></script>
+<script src="{{ asset('contact/lib/owlcarousel/owl.carousel.min.js') }}"></script>
 
 <!-- Template Javascript -->
 <script src="{{ asset('contact/js/main.js') }}"></script>
